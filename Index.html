@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashutosh ❤️ Nitu | Our Love Story</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:linear-gradient(135deg,#210d19,#54243b,#170d19);
+ color:#fff;text-align:center;min-height:100vh;
+}
+.container{padding:65px 20px 30px}
+.heart{font-size:55px;color:#ff8ba9}
+h1{font-size:36px;color:#ffd4df}
+p{color:#f3cbd7;line-height:1.8}
+.card{
+ max-width:420px;margin:35px auto;
+ padding:30px 22px;border:1px solid #bd8298;
+ border-radius:22px;background:#ffffff12;
+ box-shadow:0 10px 40px #0006;
+}
+input{
+ width:100%;padding:15px;border-radius:10px;
+ border:1px solid #d99bad;background:#fff;
+ font-size:16px;margin:15px 0;
+}
+button{
+ padding:14px 28px;border:0;border-radius:30px;
+ background:#e9a0b7;color:#351322;
+ font-size:16px;font-weight:bold;cursor:pointer;
+}
+#album{display:none;padding:20px}
+.gallery{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;max-width:700px;margin:25px auto;
+}
+.photo{
+ background:#ffffff15;border-radius:15px;
+ padding:25px 8px;border:1px solid #bd8298;
+}
+.photo a{color:#ffd4df;text-decoration:none}
+footer{padding:30px;color:#eeb8c9}
+</style>
+</head>
+<body>
+<div class="container" id="login">
+ <div class="heart">♥</div>
+ <h1>Ashutosh & Nitu</h1>
+ <p>Two Hearts, One Beautiful Story</p>
+ <div class="card">
+  <h2>Our Private Album 🔐</h2>
+  <p>Every picture tells a beautiful story.</p>
+  <input type="password" id="pass"
+   placeholder="Enter Your Secret Password">
+  <button onclick="unlock()">Open Our Memories ❤️</button>
+  <p id="error"></p>
+ </div>
+</div>
+
+<div id="album">
+ <div class="heart">♥</div>
+ <h1>Welcome to Our World</h1>
+ <p>Ashutosh ❤️ Nitu</p>
+ <p>Our memories, our moments, our forever.</p>
+ <div class="gallery">
+  <div class="photo">💍<p>Engagement</p></div>
+  <div class="photo">🌼<p>Haldi Ceremony</p></div>
+  <div class="photo">🌿<p>Mehndi Ceremony</p></div>
+  <div class="photo">👰<p>Wedding Memories</p></div>
+  <div class="photo">❤️<p>Our Special Moments</p></div>
+  <div class="photo">✨<p>Forever Together</p></div>
+ </div>
+ <p>Made with Love ❤️</p>
+</div>
+
+<footer>Forever Starts With Us | Ashutosh ❤️ Nitu</footer>
+
+<script>
+function unlock(){
+ const password=document.getElementById("pass").value;
+ if(password==="Nitu@2111"){
+  document.getElementById("login").style.display="none";
+  document.getElementById("album").style.display="block";
+ }else{
+  document.getElementById("error").innerText="Wrong password! Try again ❤️";
+ }
+}
+</script>
+</body>
+</html>
